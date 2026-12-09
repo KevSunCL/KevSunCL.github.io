@@ -246,23 +246,6 @@ redirect_from:
 .cta-box p b { color: var(--accent); }
 </style>
 
-<!-- ═══════════ HERO BANNER ═══════════ -->
-<div class="hero-banner">
-  <h2>Kevin (Kun) Sun&nbsp;&nbsp;孙坤</h2>
-  <div class="hero-subtitle">Professor of Computational Linguistics</div>
-  <div class="hero-affiliation">
-    Director, Institute of AI and Language Science · School of Foreign Languages, Tongji University
-  </div>
-  <div class="quick-links">
-    <a href="https://scholar.google.com/citations?user=zE_8aHUAAAAJ&hl=en">Google Scholar</a>
-    <a href="https://orcid.org/0000-0001-9766-269X">ORCID</a>
-    <a href="https://www.semanticscholar.org/author/Kun-Sun/2018689945">Semantic Scholar</a>
-    <a href="https://KevSunCL.github.io/publications/">Publications</a>
-    <a href="https://KevSunCL.github.io/cv/">CV</a>
-    <a href="https://github.com/fivehills">GitHub</a>
-    <a href="mailto:kunsun@tongji.edu.cn">Email</a>
-  </div>
-</div>
 
 I am a **Professor of Computational Linguistics** and **Director of the Institute of AI and Language Science** at Tongji University. My research investigates **how language and contextual meaning are represented and processed in human and artificial intelligence**, bridging computational linguistics, cognitive science, and AI.
 
@@ -404,11 +387,11 @@ My research comprises **60+ publications**, including **40+ peer-reviewed journa
 <!-- ═══════════ CURRENT PROJECTS ═══════════ -->
 <div class="section-title">Current Projects</div>
 
-- **Contextual semantic relevance across reading, speech, and the brain** — extending attention-aware measures of semantic relevance from eye-movement data to EEG (N400/P600) and fMRI BOLD responses during naturalistic comprehension.
-- **Non-linear effects of semantic relevance in spontaneous speech** — modeling how contextual fit shapes word duration and prosody, linking self-supervised speech representations to human processing.
-- **Pragmatic alignment of LLMs** — evaluating politeness, figurative meaning, and social-pragmatic judgments of large language models against human norms (with R. Wang).
-- **Scaling, emergence, and the fragility of "cultural tendencies" in LLMs** — statistical re-examination of emergent abilities and the stability of culturally-framed model behavior.
-- **Neural–symbolic reasoning pipelines** — DSPy-based approaches to strengthen spatial and structured reasoning in large language models.
+- - **Cognitive modeling of human language and information processing** — investigating how contextual semantic relevance and sequential contextual fit contribute to human language comprehension and information processing, drawing on behavioral, eye-tracking, and brain-response data.
+- **Computational approaches to linguistic structure** — developing computational methods to investigate linguistic structure across multiple levels, from words and sentences to discourse.
+- **Representations and behavior in large language models** — comparing internal representations and observable behavior in LLMs, examining where they converge and diverge across tasks and contexts.
+- **Cognitive alignment between LLMs and humans** — investigating how LLMs align with human cognitive processes, judgments, and patterns of language understanding.
+- **Cognitively inspired intelligent system development** — integrating insights from human cognition into the design and development of intelligent systems, including personality-focused models and automated language assessment.
 
 <!-- ═══════════ CONTACT CTA ═══════════ -->
 <div class="cta-box">
