@@ -387,7 +387,7 @@ My research comprises **60+ publications**, including **40+ peer-reviewed journa
 <!-- ═══════════ CURRENT PROJECTS ═══════════ -->
 <div class="section-title">Current Projects</div>
 
-- - **Cognitive modeling of human language and information processing** — investigating how contextual semantic relevance and sequential contextual fit contribute to human language comprehension and information processing, drawing on behavioral, eye-tracking, and brain-response data.
+- **Cognitive modeling of human language and information processing** — investigating how contextual semantic relevance and sequential contextual fit contribute to human language comprehension and information processing, drawing on behavioral, eye-tracking, and brain-response data.
 - **Computational approaches to linguistic structure** — developing computational methods to investigate linguistic structure across multiple levels, from words and sentences to discourse.
 - **Representations and behavior in large language models** — comparing internal representations and observable behavior in LLMs, examining where they converge and diverge across tasks and contexts.
 - **Cognitive alignment between LLMs and humans** — investigating how LLMs align with human cognitive processes, judgments, and patterns of language understanding.
