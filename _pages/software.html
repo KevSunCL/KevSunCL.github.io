@@ -8,57 +8,29 @@ author_profile: true
 {% include base_path %}
 
 <style>
-/* ── Hero — circuit-board tech feel ── */
+/* ── Hero ── */
 .sw-hero {
-  background: linear-gradient(145deg, #1e293b 0%, #0f172a 60%, #1e1b4b 100%);
-  color: #cbd5e1;
-  padding: 2.2rem 2rem;
-  border-radius: 8px;
-  margin-bottom: 2rem;
-  position: relative;
-  overflow: hidden;
-  border: 1px solid #334155;
-}
-.sw-hero::before {
-  content: '';
-  position: absolute;
-  top: 0; left: 0; right: 0; bottom: 0;
-  background:
-    radial-gradient(circle at 20% 80%, rgba(99,102,241,0.08) 0%, transparent 50%),
-    radial-gradient(circle at 80% 20%, rgba(14,165,233,0.08) 0%, transparent 50%);
-  pointer-events: none;
-}
-.sw-hero::after {
-  content: '';
-  position: absolute;
-  top: 0; right: 0; bottom: 0; width: 200px;
-  background: repeating-linear-gradient(
-    90deg,
-    transparent,
-    transparent 18px,
-    rgba(99,102,241,0.06) 18px,
-    rgba(99,102,241,0.06) 19px
-  );
-  pointer-events: none;
+  background: transparent;
+  color: #494e52;
+  padding: 0 0 1.25rem;
+  border-bottom: 1px solid #e5e7eb;
+  margin-bottom: 1.5rem;
 }
 .sw-hero h2 {
-  margin: 0 0 0.5rem 0;
+  margin: 0 0 0.5rem;
   font-size: 1.4rem;
-  color: #f1f5f9;
+  color: #494e52;
   font-weight: 700;
-  position: relative;
 }
 .sw-hero p {
-  font-size: 0.92rem;
-  color: #94a3b8;
+  font-size: 0.95rem;
+  color: #5f6872;
   margin: 0;
-  line-height: 1.65;
-  position: relative;
+  line-height: 1.7;
 }
 .sw-hero strong {
-  color: #a5b4fc;
+  color: #343a40;
 }
-
 /* ── Section header — indigo accent ── */
 .sw-section {
   font-size: 1.08rem;
@@ -304,18 +276,18 @@ author_profile: true
 
 /* ── CTA ── */
 .sw-cta {
-  background: linear-gradient(145deg, #1e293b, #0f172a);
-  border: 1px solid #334155;
+  background: #f7f9fc;
+  border: 1px solid #e5e7eb;
   border-radius: 8px;
   padding: 1.3rem 1.5rem;
   margin-top: 2rem;
   text-align: center;
-  color: #94a3b8;
+  color: #5f6872;
   font-size: 0.88rem;
   line-height: 1.6;
 }
-.sw-cta strong { color: #a5b4fc; }
-.sw-cta em { color: #cbd5e1; }
+.sw-cta strong { color: #343a40; }
+.sw-cta em { color: #494e52; }
 </style>
 
 <!-- ═══════════ HERO ═══════════ -->
@@ -323,6 +295,7 @@ author_profile: true
   <h2>⚙️ Software, Tools & Resources</h2>
   <p>Committed to <strong>open science</strong> — building computational tools, fine-tuned models, multilingual databases, and specialized corpora for the research community. All resources are freely available for academic use.</p>
 </div>
+
 
 <!-- ═══════════ IMPACT STATS ═══════════ -->
 <div class="sw-counters">
