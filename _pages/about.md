@@ -9,360 +9,321 @@ redirect_from:
 ---
 
 <style>
-/* ── Hero banner ── */
-.hero-banner {
-  background: linear-gradient(135deg, #e0f2fe 0%, #bae6fd 40%, #7dd3fc 100%);
-  color: #0c4a6e;
-  padding: 2rem 2rem;
-  border-radius: 10px;
-  margin-bottom: 2rem;
-  position: relative;
-  overflow: hidden;
-  border: 1px solid #7dd3fc;
-}
-.hero-banner::before {
-  content: '';
-  position: absolute;
-  top: -50%;
-  right: -20%;
-  width: 400px;
-  height: 400px;
-  background: radial-gradient(circle, rgba(255,255,255,0.5) 0%, transparent 70%);
-  border-radius: 50%;
-}
-.hero-banner h2 {
-  margin: 0 0 0.3rem 0;
-  font-size: 1.4rem;
-  color: #0c4a6e;
-  font-weight: 700;
-  letter-spacing: 0.5px;
-}
-.hero-banner .hero-subtitle {
-  font-size: 1.05rem;
-  color: #075985;
-  margin-bottom: 0.2rem;
-  font-weight: 500;
-}
-.hero-banner .hero-affiliation {
-  font-size: 0.92rem;
-  color: #0369a1;
+/* ── Design tokens · Warm grey + brick red ── */
+:root {
+  --ink:        #2b2724;   /* 近黑暖褐 */
+  --ink-soft:   #4a443e;
+  --muted:      #8a8178;
+  --accent:     #8c3a2b;   /* 砖红 / 赭石 */
+  --accent-2:   #a8503f;
+  --line:       #e7e2db;   /* 暖灰线条 */
+  --surface:    #faf8f5;   /* 米白底 */
+  --card-bg:    #ffffff;
 }
 
-/* ── Stats row ── */
-.stats-row {
-  display: flex;
-  gap: 1rem;
-  margin: 1.5rem 0 2rem 0;
-  flex-wrap: wrap;
+/* ── Dark mode fallback ── */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink:        #ece7e1;
+    --ink-soft:   #cbc4bb;
+    --muted:      #9a9087;
+    --accent:     #d98570;   /* 深色下砖红提亮，保证对比度 */
+    --accent-2:   #e09a86;
+    --line:       #3a352f;
+    --surface:    #26231f;
+    --card-bg:    #2b2724;
+  }
+  .hero-banner { background: transparent; }
 }
-.stat-card {
-  flex: 1;
-  min-width: 140px;
-  background: #f7f9fc;
-  border: 1px solid #e2e8f0;
-  border-left: 4px solid #2c5282;
-  border-radius: 6px;
-  padding: 1rem 1.1rem;
-  text-align: center;
-  transition: transform 0.2s, box-shadow 0.2s;
+
+/* ── Hero banner ── */
+.hero-banner {
+  background: var(--card-bg);
+  color: var(--ink);
+  padding: 1.6rem 0 1.4rem 0;
+  margin-bottom: 1.6rem;
+  border-bottom: 3px solid var(--accent);
 }
-.stat-card:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(44,82,130,0.12);
-}
-.stat-card .stat-number {
+.hero-banner h2 {
+  margin: 0 0 0.35rem 0;
   font-size: 1.6rem;
-  font-weight: 800;
-  color: #2c5282;
-  line-height: 1.2;
+  color: var(--ink);
+  font-weight: 700;
+  letter-spacing: 0.2px;
 }
-.stat-card .stat-label {
-  font-size: 0.78rem;
-  color: #5a6a7e;
-  margin-top: 0.25rem;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
+.hero-banner .hero-subtitle {
+  font-size: 1.02rem;
+  color: var(--accent);
+  margin-bottom: 0.25rem;
+  font-weight: 600;
 }
+.hero-banner .hero-affiliation {
+  font-size: 0.9rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+.hero-banner .hero-affiliation a { color: var(--accent); }
+
+/* ── Quick links ── */
+.quick-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0 0 0;
+}
+.quick-links a {
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 0.3rem 0.75rem;
+  text-decoration: none;
+  transition: border-color 0.2s, color 0.2s;
+}
+.quick-links a:hover { border-color: var(--accent); color: var(--accent); }
 
 /* ── Research cards ── */
 .research-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
-  gap: 1rem;
-  margin: 1.2rem 0 2rem 0;
-}
-@media (max-width: 900px) {
-  .research-grid { grid-template-columns: 1fr 1fr; }
+  grid-template-columns: 1fr 1fr;
+  gap: 0.9rem;
+  margin: 1.2rem 0 1.5rem 0;
 }
 @media (max-width: 700px) {
   .research-grid { grid-template-columns: 1fr; }
 }
 .research-card {
-  background: #fff;
-  border: 1px solid #e2e8f0;
-  border-radius: 8px;
-  padding: 1.2rem 1.3rem;
-  transition: transform 0.2s, box-shadow 0.2s;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 1.1rem 1.25rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
 }
 .research-card:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
-}
-.research-card .card-icon {
-  font-size: 1.6rem;
-  margin-bottom: 0.4rem;
+  border-color: var(--accent-2);
+  box-shadow: 0 2px 10px rgba(140,58,43,0.07);
 }
 .research-card h4 {
-  margin: 0 0 0.4rem 0;
-  font-size: 0.95rem;
-  color: #1a365d;
+  margin: 0 0 0.45rem 0;
+  font-size: 0.98rem;
+  color: var(--accent);
+  font-weight: 700;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--line);
 }
 .research-card p {
   margin: 0;
-  font-size: 0.85rem;
-  color: #4a5568;
-  line-height: 1.5;
+  font-size: 0.86rem;
+  color: var(--ink-soft);
+  line-height: 1.55;
 }
 
 /* ── Timeline ── */
 .timeline {
   position: relative;
-  padding-left: 28px;
-  margin: 1rem 0 2rem 0;
+  padding-left: 26px;
+  margin: 1rem 0 1.5rem 0;
 }
 .timeline::before {
   content: '';
   position: absolute;
-  left: 8px;
+  left: 7px;
   top: 4px;
   bottom: 4px;
   width: 2px;
-  background: linear-gradient(to bottom, #2c5282, #93b5e1);
+  background: var(--line);
 }
 .timeline-item {
   position: relative;
-  margin-bottom: 1.1rem;
+  margin-bottom: 1rem;
 }
 .timeline-item::before {
   content: '';
   position: absolute;
-  left: -24px;
-  top: 6px;
-  width: 12px;
-  height: 12px;
+  left: -23px;
+  top: 5px;
+  width: 11px;
+  height: 11px;
   border-radius: 50%;
-  background: #2c5282;
-  border: 2px solid #fff;
-  box-shadow: 0 0 0 2px #2c5282;
+  background: var(--card-bg);
+  border: 2px solid var(--muted);
 }
 .timeline-item.current::before {
-  background: #38a169;
-  box-shadow: 0 0 0 2px #38a169;
+  background: var(--accent);
+  border-color: var(--accent);
 }
 .timeline-item .tl-title {
   font-weight: 700;
   font-size: 0.92rem;
-  color: #1a202c;
+  color: var(--ink);
 }
 .timeline-item .tl-detail {
-  font-size: 0.84rem;
-  color: #5a6a7e;
+  font-size: 0.83rem;
+  color: var(--muted);
 }
 
 /* ── Editorial badges ── */
 .badge-row {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.6rem;
-  margin: 0.8rem 0 1.5rem 0;
+  gap: 0.5rem;
+  margin: 0.8rem 0 1.4rem 0;
 }
 .badge {
   display: inline-flex;
   align-items: center;
-  gap: 0.4rem;
-  background: #edf2f7;
-  border: 1px solid #cbd5e0;
-  border-radius: 20px;
-  padding: 0.4rem 0.9rem;
+  gap: 0.45rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 0.4rem 0.85rem;
   font-size: 0.82rem;
-  color: #2d3748;
+  color: var(--ink-soft);
   font-weight: 500;
-  transition: background 0.2s;
 }
-.badge:hover { background: #e2e8f0; }
 .badge .badge-dot {
-  width: 7px; height: 7px;
+  width: 6px; height: 6px;
   border-radius: 50%;
-  background: #2c5282;
+  background: var(--accent);
   flex-shrink: 0;
-}
-
-/* ── Skills bars ── */
-.skills-section {
-  margin: 1rem 0 2rem 0;
-}
-.skill-item {
-  margin-bottom: 0.7rem;
-}
-.skill-item .skill-header {
-  display: flex;
-  justify-content: space-between;
-  font-size: 0.84rem;
-  margin-bottom: 0.25rem;
-  color: #2d3748;
-  font-weight: 600;
-}
-.skill-bar {
-  height: 8px;
-  background: #e2e8f0;
-  border-radius: 4px;
-  overflow: hidden;
-}
-.skill-fill {
-  height: 100%;
-  border-radius: 4px;
-  background: linear-gradient(90deg, #2c5282, #4299e1);
 }
 
 /* ── Section title accent ── */
 .section-title {
-  font-size: 1.15rem;
-  color: #1a365d;
-  border-bottom: 2px solid #2c5282;
-  padding-bottom: 0.4rem;
-  margin: 2rem 0 1rem 0;
-  display: inline-block;
+  font-size: 1.12rem;
+  color: var(--accent);
+  border-bottom: 2px solid var(--line);
+  padding-bottom: 0.35rem;
+  margin: 2.2rem 0 1rem 0;
+  font-weight: 700;
+  letter-spacing: 0.2px;
 }
+
+/* ── Publication list ── */
+.pub-list {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0.5rem 0;
+}
+.pub-list li {
+  position: relative;
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+  line-height: 1.5;
+  border-left: 2px solid var(--line);
+  margin-left: 2px;
+  padding-left: 1rem;
+  padding-bottom: 0.9rem;
+}
+.pub-list li::before {
+  content: '';
+  position: absolute;
+  left: -5px;
+  top: 6px;
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+.pub-list .pub-venue { color: var(--accent); font-weight: 600; }
+.pub-list a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--line); }
+.pub-list a:hover { text-decoration-color: var(--accent); }
 
 /* ── CTA box ── */
 .cta-box {
-  background: linear-gradient(135deg, #ebf4ff 0%, #f0f7ff 100%);
-  border: 1px solid #bee3f8;
-  border-radius: 8px;
-  padding: 1.3rem 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  border-radius: 6px;
+  padding: 1.1rem 1.4rem;
   margin-top: 2rem;
-  text-align: center;
 }
 .cta-box p {
   margin: 0;
-  font-size: 0.92rem;
-  color: #2d3748;
-  line-height: 1.6;
-  font-style: italic;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+  line-height: 1.65;
 }
+.cta-box p b { color: var(--accent); }
 </style>
 
 <!-- ═══════════ HERO BANNER ═══════════ -->
 <div class="hero-banner">
-  <h2>Kevin (Kun) Sun 孙坤</h2>
+  <h2>Kevin (Kun) Sun&nbsp;&nbsp;孙坤</h2>
   <div class="hero-subtitle">Professor of Computational Linguistics</div>
-  <div class="hero-affiliation">Director, Institute of AI and Language Science · School of Foreign Languages, Tongji University</div>
-</div>
-
-I am the **Director of the Institute of AI and Language Science** and a **Professor of Computational Linguistics** at Tongji University. My research investigates **how language and contextual meaning are represented and processed in human and artificial intelligence**, bridging computational linguistics, cognitive science, and AI.
-
-My work centers on three interconnected areas: **computational language and human cognition**, **language intelligence in AI**, and **human–AI cognitive alignment**. I combine computational modeling and large language models with behavioral and cognitive-neuroscience methods, including eye-tracking, EEG, and fMRI, to study language comprehension and representation across humans and machines. A particular focus is the development of **interpretable computational measures** that connect linguistic structure and context with machine representations and human behavioral and neural dynamics.
-
-More broadly, I aim to develop a **cognitively grounded science of language and AI** that uses insights from human language and cognition to understand, evaluate, and improve artificial intelligence.
-
-<!-- ═══════════ STATS AT A GLANCE ═══════════ -->
-<div class="stats-row">
-  <div class="stat-card">
-    <div class="stat-number">60+</div>
-    <div class="stat-label">International Journal Publications</div>
+  <div class="hero-affiliation">
+    Director, Institute of AI and Language Science · School of Foreign Languages, Tongji University
   </div>
-  <div class="stat-card">
-    <div class="stat-number">6+</div>
-    <div class="stat-label">Programming Languages</div>
-  </div>
-  <div class="stat-card">
-    <div class="stat-number">4</div>
-    <div class="stat-label">Editorial Board Roles</div>
-  </div>
-  <div class="stat-card">
-    <div class="stat-number">4</div>
-    <div class="stat-label">Languages</div>
+  <div class="quick-links">
+    <a href="https://scholar.google.com/citations?user=zE_8aHUAAAAJ&hl=en">Google Scholar</a>
+    <a href="https://orcid.org/0000-0001-9766-269X">ORCID</a>
+    <a href="https://www.semanticscholar.org/author/Kun-Sun/2018689945">Semantic Scholar</a>
+    <a href="https://KevSunCL.github.io/publications/">Publications</a>
+    <a href="https://KevSunCL.github.io/cv/">CV</a>
+    <a href="https://github.com/fivehills">GitHub</a>
+    <a href="mailto:kunsun@tongji.edu.cn">Email</a>
   </div>
 </div>
+
+I am a **Professor of Computational Linguistics** and **Director of the Institute of AI and Language Science** at Tongji University. My research investigates **how language and contextual meaning are represented and processed in human and artificial intelligence**, bridging computational linguistics, cognitive science, and AI.
+
+My work combines large language models and computational modeling with behavioral and cognitive-neuroscience methods—including eye-tracking, EEG, and fMRI—to study language comprehension and representation across humans and machines. A central aim is to develop **interpretable computational measures** that connect linguistic structure and context with machine representations and human behavioral and neural dynamics. More broadly, I seek to build a **cognitively grounded science of language and AI**, using insights from human cognition to understand, evaluate, and improve artificial intelligence.
+
+I am also a **Principal Investigator** at the [Shanghai Research Institute for Autonomous Intelligent Systems (Tongji AI Center)](https://srias.tongji.edu.cn/) and the **Center for Digital Humanities** at Tongji University.
+
+> **I am actively recruiting PhD students.** Prospective students interested in NLP, computational cognitive modeling, or human–AI alignment are warmly encouraged to get in touch.
 
 <!-- ═══════════ RESEARCH FOCUS ═══════════ -->
-<h2 class="section-title">🔬 Research Focus</h2>
+<div class="section-title">Research Focus</div>
 
-
-My research investigates **how language and contextual meaning are represented and processed in human and artificial intelligence**. It spans three core themes—**computational language and human cognition**, **language intelligence in AI**, and **human–AI cognitive alignment**—with complementary work in speech, computational discourse, and responsible AI.
+My research is organized around four interconnected directions:
 
 <div class="research-grid">
 
   <div class="research-card">
-    <div class="card-icon">🧠</div>
-    <h4>Computational Language & Human Cognition</h4>
-    <p>
-      Developing interpretable computational models of language comprehension,
-      prediction, semantic integration, and discourse processing, using behavioral,
-      eye-tracking, EEG, and fMRI evidence.
-    </p>
-  </div>
-
-  <div class="research-card">
-    <div class="card-icon">🤖</div>
-    <h4>Language Intelligence in AI</h4>
+    <h4>Natural Language Processing</h4>
     <p>
       Investigating the linguistic, pragmatic, and reasoning capabilities of large
-      language models, including their internal representations, contextual
-      generalization, and mechanisms of language understanding.
+      language models—including their internal representations, contextual
+      generalization, and mechanisms of language understanding—alongside work on
+      speech and multimodal processing.
     </p>
   </div>
 
   <div class="research-card">
-    <div class="card-icon">🔗</div>
-    <h4>Human–AI Cognitive Alignment</h4>
+    <h4>Computational Modeling of Human Cognition</h4>
     <p>
-      Comparing human behavioral and neural dynamics with representations and
-      computations in artificial models to identify where human and machine
+      Developing interpretable computational models of language comprehension,
+      prediction, semantic integration, and discourse processing, grounded in
+      behavioral, eye-tracking, EEG, and fMRI evidence.
+    </p>
+  </div>
+
+  <div class="research-card">
+    <h4>Cognitive Alignment between Human and AI</h4>
+    <p>
+      Comparing human behavioral and neural dynamics with the representations and
+      computations of artificial models to identify where human and machine
       language processing converge and diverge.
     </p>
   </div>
 
   <div class="research-card">
-    <div class="card-icon">🎙️</div>
-    <h4>Speech & Multimodal Language Processing</h4>
+    <h4>Cognitively Grounded Artificial Intelligence</h4>
     <p>
-      Studying spoken-language processing through computational modeling,
-      self-supervised speech representations, prosody, and multimodal signals,
-      with a focus on links between linguistic structure and human cognition.
-    </p>
-  </div>
-
-  <div class="research-card">
-    <div class="card-icon">📜</div>
-    <h4>Computational Discourse & Digital Humanities</h4>
-    <p>
-      Developing computational approaches to discourse structure, coherence,
-      information flow, language change, and large-scale text analysis across
-      languages, genres, and historical corpora.
-    </p>
-  </div>
-
-  <div class="research-card">
-    <div class="card-icon">⚖️</div>
-    <h4>Responsible AI, Evaluation & Language Education</h4>
-    <p>
-      Evaluating AI systems for linguistic competence, cognitive and cultural
-      biases, and human alignment, while translating computational language
-      research into responsible applications in language education and digital
-      scholarship.
+      Using insights from human language and cognition to evaluate and improve AI
+      systems—assessing linguistic competence, cognitive and cultural biases, and
+      human alignment, and translating these into responsible applications.
     </p>
   </div>
 
 </div>
 
-
 <!-- ═══════════ CAREER TIMELINE ═══════════ -->
-<h2 class="section-title">🎓 Academic Positions</h2>
+<div class="section-title">Academic Positions</div>
 
 <div class="timeline">
   <div class="timeline-item current">
-    <div class="tl-title">Full Tenured Professor & Institute Director</div>
+    <div class="tl-title">Full Tenured Professor &amp; Institute Director</div>
     <div class="tl-detail">Tongji University · Institute of AI and Language Science · 2025–present</div>
   </div>
   <div class="timeline-item">
@@ -370,77 +331,86 @@ My research investigates **how language and contextual meaning are represented a
     <div class="tl-detail">University of Tübingen · 2024</div>
   </div>
   <div class="timeline-item">
-    <div class="tl-title">Assistant Professor & Research Scientist</div>
+    <div class="tl-title">Assistant Professor &amp; Senior Research Scientist</div>
     <div class="tl-detail">University of Tübingen · 2017–2025</div>
   </div>
 </div>
 
+<!-- ═══════════ RESEARCH FUNDING ═══════════ -->
+<div class="section-title">Research Funding</div>
+
+I have led and participated in **multiple national research grants**, including projects funded by national science foundations, supporting my research on computational language, cognition, and AI.
+
+<!-- ═══════════ SELECTED PUBLICATIONS ═══════════ -->
+<div class="section-title">Selected Publications</div>
+
+<p style="font-size:0.86rem;color:var(--muted);margin-bottom:0.3rem;">
+A full list is available on my <a href="https://KevSunCL.github.io/publications/" style="color:var(--accent);">publications page</a> and <a href="https://scholar.google.com/citations?user=zE_8aHUAAAAJ&hl=en" style="color:var(--accent);">Google Scholar</a>.
+</p>
+
+<ul class="pub-list">
+  <li>
+    <b>Sun, K.</b> (2022). Colloquialization as a key factor in historical changes of rational and emotional words.
+    <span class="pub-venue">Proceedings of the National Academy of Sciences (PNAS)</span>, 119(26), e2205563119. <em>★ Featured by MIT Technology Review</em>
+    [<a href="https://doi.org/10.1073/pnas.2205563119">DOI</a>]
+  </li>
+  <li>
+    <b>Sun, K.</b>, &amp; Liu, H. (2025). Attention-aware semantic relevance predicting Chinese sentence reading.
+    <span class="pub-venue">Cognition</span>, 105991.
+    [<a href="https://doi.org/10.1016/j.cognition.2024.105991">DOI</a>]
+  </li>
+  <li>
+    <b>Sun, K.</b>, &amp; Wang, R. (2025). Attention-aware measures of semantic relevance for predicting human reading behavior.
+    <span class="pub-venue">Linguistics</span>.
+  </li>
+  <li>
+    Wang, R., &amp; <b>Sun, K.</b> (2025). DSPy-based neural–symbolic pipeline to enhance spatial reasoning in LLMs.
+    <span class="pub-venue">Neural Networks</span>, 193, 108022.
+    [<a href="https://doi.org/10.1016/j.neunet.2025.108022">DOI</a>]
+  </li>
+  <li>
+    <b>Sun, K.</b>, Wang, R., &amp; Wu, Y. (2026). Affective profiles of figurative language: Cognitive and computational insights.
+    <span class="pub-venue">Cognitive Computation</span>, 18:115.
+    [<a href="https://doi.org/10.1007/s12559-026-10648-w">DOI</a>]
+  </li>
+</ul>
+
 <!-- ═══════════ JOURNAL EDITORIAL ROLES ═══════════ -->
-<h2 class="section-title">📝 Journal Editorial Roles</h2>
+<div class="section-title">Journal Editorial Roles</div>
 
 <div class="badge-row">
   <span class="badge"><span class="badge-dot"></span>Review Editor · Frontiers in Psychology</span>
-  <span class="badge"><span class="badge-dot"></span>Editorial Board · Scientific Reports （journal published by Nature）</span>
-   <span class="badge"><span class="badge-dot"></span>Editorial Board · Humanites and Social Communications (journal published by Nature)</span>
+  <span class="badge"><span class="badge-dot"></span>Editorial Board · Scientific Reports (Nature)</span>
+  <span class="badge"><span class="badge-dot"></span>Editorial Board · Humanities and Social Sciences Communications (Nature)</span>
   <span class="badge"><span class="badge-dot"></span>Editorial Board · BMC Psychology</span>
 </div>
 
 <!-- ═══════════ IMPACT & RECOGNITION ═══════════ -->
-<h2 class="section-title">🏆 Impact & Recognition</h2>
+<div class="section-title">Impact &amp; Recognition</div>
 
-My research has led to **30+ peer-reviewed journal publications** in top-tier international venues including *Cognition*, *Cognitive Science*, *Linguistics*, *Neural Networks*, and *PNAS*, and **10  confernce papers** in ACL and other AI top conferences, as well as **10+ publications** in leading Chinese CSSCI journals such as *中国语文* and *当代语言学*. Many of my works have been reprinted in *人大复印资料* and *中国社会科学文摘*. My research has been featured in **MIT Technology Review**.
+My research comprises **60+ publications**, including **40+ peer-reviewed journal articles** in top-tier international venues—such as *PNAS*, *Cognition*, *Cognitive Science*, *Cognitive Computation*, *Linguistics*, and *Neural Networks*—together with **10+ papers** at leading AI conferences including *ACL*, *EMNLP*, *Interspeech*, and *ICLR*, and **10+ articles** in top Chinese CSSCI journals such as *中国语文* and *当代语言学*. Several of my Chinese publications have been reprinted in *人大复印资料* and *中国社会科学文摘*, and my work has been featured in **MIT Technology Review**.
 
 <!-- ═══════════ TECHNICAL EXPERTISE ═══════════ -->
-<h2 class="section-title">💻 Technical Expertise</h2>
+<div class="section-title">Technical Expertise</div>
 
-<div class="skills-section">
-  <div class="skill-item">
-    <div class="skill-header"><span>Python</span><span>Advanced</span></div>
-    <div class="skill-bar"><div class="skill-fill" style="width: 95%"></div></div>
-  </div>
-  <div class="skill-item">
-    <div class="skill-header"><span>R</span><span>Advanced</span></div>
-    <div class="skill-bar"><div class="skill-fill" style="width: 92%"></div></div>
-  </div>
-  <div class="skill-item">
-    <div class="skill-header"><span>PyTorch</span><span>Advanced</span></div>
-    <div class="skill-bar"><div class="skill-fill" style="width: 90%"></div></div>
-  </div>
-  <div class="skill-item">
-    <div class="skill-header"><span>C</span><span>Intermediate</span></div>
-    <div class="skill-bar"><div class="skill-fill" style="width: 60%"></div></div>
-  </div>
-  <div class="skill-item">
-    <div class="skill-header"><span>Linux Shell</span><span>Intermediate</span></div>
-    <div class="skill-bar"><div class="skill-fill" style="width: 60%"></div></div>
-  </div>
-</div>
-<h3>Methods</h3>
-<p>
-Statistical modeling · GAMMs · Bayesian methods · Deep learning ·
-LLM probing and representation analysis · Eye-tracking · EEG · fMRI ·
-Speech self-supervised learning
-</p>
+**Programming:** Python and R (advanced); PyTorch (advanced); C and Linux Shell (intermediate).
 
-**Experimental Methods**: Eye-tracking · EEG · fMRI · Online experiments  
-**Languages**: Chinese (native) · English (fluent) · German (intermediate) · Japanese (intermediate)
+**Methods:** Statistical modeling · GAMMs · Bayesian methods · Deep learning · LLM probing and representation analysis · Speech self-supervised learning.
+
+**Experimental methods:** Eye-tracking · EEG · fMRI · Online experiments.
+
+**Languages:** Chinese (native) · English (fluent) · German (intermediate) · Japanese (intermediate).
 
 <!-- ═══════════ CURRENT PROJECTS ═══════════ -->
-<h2 class="section-title">🚀 Current Projects</h2>
+<div class="section-title">Current Projects</div>
 
-My current projects examine **language and contextual meaning across human and artificial intelligence**, connecting computational modeling, cognitive neuroscience, large language models, and speech technologies:
-
-- **Contextual meaning in human language comprehension:** investigating how semantic relevance, contextual fit, and surprisal independently shape reading, speech processing, and neural dynamics using behavioral, eye-tracking, EEG, and fMRI data
-
-- **Language intelligence and internal representations in LLMs:** studying reasoning, pragmatics, contextual generalization, and internal representations through controlled evaluation, probing, and representation-level analysis
-
-- **Human–AI cognitive alignment:** comparing human behavioral and neural responses with computational measures and model representations to identify shared and divergent mechanisms of language processing
-
-- **Speech representations and linguistic structure:** investigating how speech self-supervised learning models encode linguistic information, including the sparse localization and representation of various linguistic expressions
-
-- **Affective and social language intelligence:** examining how humans and language models represent emotion, figurative meaning, politeness, and other socially situated aspects of language across languages and contexts.
+- **Contextual semantic relevance across reading, speech, and the brain** — extending attention-aware measures of semantic relevance from eye-movement data to EEG (N400/P600) and fMRI BOLD responses during naturalistic comprehension.
+- **Non-linear effects of semantic relevance in spontaneous speech** — modeling how contextual fit shapes word duration and prosody, linking self-supervised speech representations to human processing.
+- **Pragmatic alignment of LLMs** — evaluating politeness, figurative meaning, and social-pragmatic judgments of large language models against human norms (with R. Wang).
+- **Scaling, emergence, and the fragility of "cultural tendencies" in LLMs** — statistical re-examination of emergent abilities and the stability of culturally-framed model behavior.
+- **Neural–symbolic reasoning pipelines** — DSPy-based approaches to strengthen spatial and structured reasoning in large language models.
 
 <!-- ═══════════ CONTACT CTA ═══════════ -->
 <div class="cta-box">
-  <p>I'm always excited to discuss research collaborations, student supervision opportunities, or innovative applications of computational linguistics, AI and cognitive computation. Feel free to reach out at <b>sharpksun at hotmail.com</b>!</p>
+  <p>I welcome discussions on research collaborations, PhD student supervision, and applications of computational linguistics, AI, and cognitive computation. Feel free to reach out at <b>kunsun [at] tongji.edu.cn</b>.</p>
 </div>
