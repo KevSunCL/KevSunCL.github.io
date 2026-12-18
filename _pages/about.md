@@ -334,8 +334,21 @@ A full list is available on my <a href="https://KevSunCL.github.io/publications/
 <ul class="pub-list">
   <li>
     <b>Sun, K.</b> (2022). Colloquialization as a key factor in historical changes of rational and emotional words.
-    <span class="pub-venue">Proceedings of the National Academy of Sciences (PNAS)</span>, 119(26), e2205563119. <em>★ Featured by MIT Technology Review</em>
+    <span class="pub-venue">Proceedings of the National Academy of Sciences (PNAS)</span>, 119(26), e2205563119.
+    <em>★ Featured by MIT Technology Review</em>
     [<a href="https://doi.org/10.1073/pnas.2205563119">DOI</a>]
+  </li>
+  <li>
+    Wang, R., &amp; <b>Sun, K*.</b> (2027). Post-Training Changes Replies to Emotional Messages While Measured Affect Representations Remain Stable.
+    <span class="pub-venue">International Conference on Learning Representations (ICLR 2027)</span>.
+    <strong style="color: #247a42;">Accepted</strong>
+    [<a href="https://openreview.net/forum?id=s1LKsHTyUa">OpenReview</a>]
+  </li>
+  <li>
+    Wang, R., &amp; <b>Sun, K*.</b> (2027). Beyond Lexical Alignment: Testing Cross-Lingual Colour Representations against Human Naming.
+    <span class="pub-venue">International Conference on Learning Representations (ICLR 2027)</span>.
+    <strong style="color: #247a42;">Accepted</strong>
+    [<a href="https://openreview.net/forum?id=N7Q7Lhbywj">OpenReview</a>]
   </li>
   <li>
     <b>Sun, K.</b>, &amp; Liu, H. (2025). Attention-aware semantic relevance predicting Chinese sentence reading.
@@ -343,13 +356,18 @@ A full list is available on my <a href="https://KevSunCL.github.io/publications/
     [<a href="https://doi.org/10.1016/j.cognition.2024.105991">DOI</a>]
   </li>
   <li>
-    <b>Sun, K.</b>, &amp; Wang, R. (2025). Attention-aware measures of semantic relevance for predicting human reading behavior.
-    <span class="pub-venue">Linguistics</span>.
-  </li>
-  <li>
     Wang, R., &amp; <b>Sun, K.</b> (2025). DSPy-based neural–symbolic pipeline to enhance spatial reasoning in LLMs.
     <span class="pub-venue">Neural Networks</span>, 193, 108022.
     [<a href="https://doi.org/10.1016/j.neunet.2025.108022">DOI</a>]
+  </li>
+  <li>
+    Wang, R., <b>Sun, K*.</b>, &amp; Guo, Y. (2026). Polite but Misaligned: Evaluating LLM Politeness Judgments Against Human Pragmatic Norms.
+    <span class="pub-venue">Findings of EMNLP 2026</span>, 26402–26421.
+    [<a href="https://doi.org/10.18653/2026.findings-emnlp.1248">DOI</a>]
+  </li>
+  <li>
+    <b>Sun, K.</b>, &amp; Wang, R. (2025). Attention-aware measures of semantic relevance for predicting human reading behavior.
+    <span class="pub-venue">Linguistics</span>.
   </li>
   <li>
     <b>Sun, K.</b>, Wang, R., &amp; Wu, Y. (2026). Affective profiles of figurative language: Cognitive and computational insights.
@@ -357,6 +375,10 @@ A full list is available on my <a href="https://KevSunCL.github.io/publications/
     [<a href="https://doi.org/10.1007/s12559-026-10648-w">DOI</a>]
   </li>
 </ul>
+
+<p style="font-size: 0.85em; color: #666;">
+  * Corresponding author
+</p>
 
 <!-- ═══════════ JOURNAL EDITORIAL ROLES ═══════════ -->
 <div class="section-title">Journal Editorial Roles</div>
