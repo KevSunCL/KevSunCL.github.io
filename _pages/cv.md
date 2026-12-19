@@ -12,7 +12,7 @@ redirect_from:
 <style>
 /* ── CV Hero — darker, tech-inspired ── */
 .cv-hero {
-  background: linear-gradient(160deg, #064e3b 0%, #065f46 40%, #047857 70%, #059669 100%);
+  background: #164d3c;
   color: #d1fae5;
   padding: 2.2rem 2rem;
   border-radius: 8px;
@@ -21,30 +21,8 @@ redirect_from:
   overflow: hidden;
   border: 1px solid #10b981;
 }
-.cv-hero::before {
-  content: '';
-  position: absolute;
-  top: 0; left: 0; right: 0; bottom: 0;
-  background: repeating-linear-gradient(
-    0deg,
-    transparent,
-    transparent 40px,
-    rgba(16,185,129,0.1) 40px,
-    rgba(16,185,129,0.1) 41px
-  );
-  pointer-events: none;
-}
-.cv-hero::after {
-  content: '';
-  position: absolute;
-  top: -40%;
-  right: -15%;
-  width: 380px;
-  height: 380px;
-  background: radial-gradient(circle, rgba(52,211,153,0.15) 0%, transparent 70%);
-  border-radius: 50%;
-  pointer-events: none;
-}
+
+
 .cv-hero .cv-name {
   font-size: 1.5rem;
   font-weight: 800;
@@ -87,7 +65,7 @@ redirect_from:
   padding: 0.5rem 0 0.5rem 1rem;
   margin: 2.2rem 0 1rem 0;
   border-left: 4px solid #059669;
-  background: linear-gradient(90deg, #ecfdf5 0%, transparent 100%);
+  background: #f0f7f3;
   letter-spacing: 0.3px;
 }
 
@@ -194,7 +172,7 @@ redirect_from:
   margin-bottom: 0.3rem;
 }
 .ri-group .ri-desc {
-  font-size: 0.83rem;
+  font-size: 0.90rem;
   color: #57606a;
   line-height: 1.55;
   padding-left: 0.8rem;
@@ -219,7 +197,7 @@ redirect_from:
   color: #065f46;
 }
 .cv-card p, .cv-card li {
-  font-size: 0.84rem;
+  font-size: 0.90rem;
   color: #57606a;
   line-height: 1.55;
 }
@@ -370,7 +348,7 @@ redirect_from:
 
 /* ── Footer ── */
 .cv-footer {
-  background: linear-gradient(160deg, #064e3b 0%, #065f46 50%, #047857 100%);
+  background: #164d3c;
   color: #a7f3d0;
   border-radius: 8px;
   padding: 1.2rem 1.5rem;
@@ -391,15 +369,22 @@ redirect_from:
   color: #ecfdf5;
   margin-bottom: 0.5rem;
 }
+@media (max-width: 600px) {
+  .cv-hero { padding: 1.4rem 1rem; }
+  .cv-pill { min-width: 105px; }
+  .cv-card { padding: 0.8rem; }
+  .cv-tag { white-space: normal; overflow-wrap: anywhere; }
+}
 </style>
 
 <!-- ═══════════ HERO ═══════════ -->
 <div class="cv-hero">
-  <div class="cv-name">Kun SUN 孙坤</div>
-  <div class="cv-title">Full Tenured Professor of Computational Linguistics</div>
+  <div class="cv-name">Kun Sun 孙坤</div>
+  <div class="cv-title">Tenured Full Professor of Computational Linguistics</div>
   <div class="cv-affil">Director, Institute of AI and Language Science · Tongji University, Shanghai</div>
+  <div class="cv-affil">Principal Investigator, Tongji AI Center and Center for Digital Humanities</div>
   <div class="cv-contact">
-    📧 kunsun@tongji.edu.cn · 📱 (+86) 18868115110 · 🌐 <a href="https://kevsuncl.github.io">kevsuncl.github.io</a>
+    📧 <a href="mailto:kunsun@tongji.edu.cn">kunsun@tongji.edu.cn</a> · 🌐 <a href="https://kevsuncl.github.io">kevsuncl.github.io</a> · <a href="https://sfs.tongji.edu.cn/info/1025/1671.htm">Tongji University Profile</a> · <a href="{{ site.baseurl }}/files/Kun_Sun_Academic_CV.pdf">Download CV (PDF)</a>
   </div>
 </div>
 
@@ -407,28 +392,59 @@ redirect_from:
 <div class="cv-stats">
   <div class="cv-pill">
     <div class="pill-num">40+</div>
-    <div class="pill-lbl">Journal Papers</div>
+    <div class="pill-lbl">International Journal Papers</div>
   </div>
   <div class="cv-pill">
-    <div class="pill-num">160K+</div>
-    <div class="pill-lbl">HuggingFace Downloads</div>
+    <div class="pill-num">10+</div>
+    <div class="pill-lbl">Conference Papers</div>
   </div>
   <div class="cv-pill">
-    <div class="pill-num">30+</div>
-    <div class="pill-lbl">Open-Source Tools</div>
+    <div class="pill-num">2</div>
+    <div class="pill-lbl">ICLR 2027 Papers Accepted</div>
   </div>
   <div class="cv-pill">
-    <div class="pill-num">15+</div>
-    <div class="pill-lbl">Corpora (11+ Languages)</div>
+    <div class="pill-num">3</div>
+    <div class="pill-lbl">National Grants as PI</div>
+  </div>
+  <div class="cv-pill">
+    <div class="pill-num">600K+</div>
+    <div class="pill-lbl">Hugging Face Downloads</div>
   </div>
   <div class="cv-pill">
     <div class="pill-num">50+</div>
-    <div class="pill-lbl">Students Supervised</div>
+    <div class="pill-lbl">BA &amp; MA Theses Supervised</div>
   </div>
 </div>
 
+<!-- ═══════════ RESEARCH INTERESTS ═══════════ -->
+<h2 class="cv-section">Research Interests</h2>
+
+<p>My research examines how language and meaning are represented and processed in humans and AI systems. I combine machine learning and computational linguistics with cognitive experiments and quantitative analyses to explain language behaviour and develop better models of language and cognition.</p>
+
+<div class="ri-group">
+  <div class="ri-title">Natural Language Processing &amp; Machine Learning</div>
+  <div class="ri-desc">Large language models, representation learning, mechanistic interpretability, semantic and pragmatic modelling, multilingual generalisation, neuro-symbolic reasoning, and speech representation learning.</div>
+</div>
+
+<div class="ri-group">
+  <div class="ri-title">Computational Modelling of Language &amp; Cognition</div>
+  <div class="ri-desc">Predictive and interpretable models of human language comprehension, reading, contextual semantic integration, and discourse processing; behavioural experiments, eye-tracking, EEG, and fMRI data analysis.</div>
+</div>
+
+<div class="ri-group">
+  <div class="ri-title">Human–AI Cognitive Alignment &amp; Interpretability</div>
+  <div class="ri-desc">Comparing model representations and response behaviour with human judgments and cognitive processes; cross-lingual and multimodal representations, affect, language understanding, and dissociations between internal representations and observable behaviour.</div>
+</div>
+
+<div class="ri-group">
+  <div class="ri-title">Cognitively Grounded Artificial Intelligence</div>
+  <div class="ri-desc">Using evidence from human cognition to improve model evaluation, reasoning, and language understanding; linguistic and cultural biases, grounded language feedback, and human-centred AI applications.</div>
+</div>
+
+<p><strong>Related research:</strong> Digital humanities, computational discourse analysis, corpus construction, historical language change, and knowledge modelling.</p>
+
 <!-- ═══════════ ACADEMIC POSITIONS ═══════════ -->
-<div class="cv-section">💼 Academic Positions</div>
+<h2 class="cv-section">Academic Positions</h2>
 
 <div class="cv-timeline">
   <div class="cv-tl-item active">
@@ -437,11 +453,21 @@ redirect_from:
     <span class="tl-date">11.2025 – present</span>
   </div>
   <div class="cv-tl-item active">
-    <div class="tl-role">Full Tenured Professor of Computational Linguistics</div>
+    <div class="tl-role">Tenured Full Professor of Computational Linguistics</div>
     <div class="tl-org">Tongji University, Shanghai</div>
     <span class="tl-date">09.2024 – present</span>
   </div>
-  <div class="cv-tl-item">
+  <div class="cv-tl-item active">
+    <div class="tl-role">Principal Investigator, Shanghai Research Institute for Autonomous Intelligent Systems (Tongji AI Center)</div>
+    <div class="tl-org">Tongji University · <a href="https://srias.tongji.edu.cn/">Research institute</a></div>
+    <span class="tl-date">2025 – present</span>
+  </div>
+  <div class="cv-tl-item active">
+    <div class="tl-role">Principal Investigator, Center for Digital Humanities</div>
+    <div class="tl-org">Tongji University</div>
+    <span class="tl-date">2025 – present</span>
+  </div>
+  <div class="cv-tl-item active">
     <div class="tl-role">Adjunct Professorial Research Fellow</div>
     <div class="tl-org">Fudan University, Shanghai</div>
     <span class="tl-date">03.2024 – present</span>
@@ -461,24 +487,19 @@ redirect_from:
     <div class="tl-org">Zhejiang International Studies University, Hangzhou</div>
     <span class="tl-date">08.2013 – 08.2016</span>
   </div>
-  <div class="cv-tl-item">
-    <div class="tl-role">Lecturer</div>
-    <div class="tl-org">Taizhou University, Taizhou</div>
-    <span class="tl-date">08.2007 – 08.2013</span>
-  </div>
 </div>
 
 <!-- ═══════════ EDUCATION ═══════════ -->
-<div class="cv-section">🎓 Education</div>
+<h2 class="cv-section">Education</h2>
 
 <div class="cv-timeline">
   <div class="cv-tl-item">
-    <div class="tl-role">Habilitation of Computational Linguistics (Professor Qualification)</div>
+    <div class="tl-role">Habilitation in Computational Linguistics (German professorial qualification)</div>
     <div class="tl-org">University of Tübingen, Germany</div>
-    <span class="tl-date">10.2017 – 06.2024</span>
+    <span class="tl-date">06.2024</span>
   </div>
   <div class="cv-tl-item">
-    <div class="tl-role">Ph.D., (Computational) Linguistics</div>
+    <div class="tl-role">Ph.D. in Computational Linguistics</div>
     <div class="tl-org">East China Normal University, Shanghai</div>
     <span class="tl-date">09.2009 – 06.2012</span>
   </div>
@@ -501,58 +522,134 @@ redirect_from:
 - Visiting PhD Student, Center for Chinese Languages, Peking University (02.2011 – 01.2012)
 - Visiting Scholar, Dept. of Linguistics, University of Manchester, U.K. (09.2010 – 01.2011)
 
-<!-- ═══════════ RESEARCH INTERESTS ═══════════ -->
-<div class="cv-section">🔬 Research Interests</div>
+<!-- ═══════════ SELECTED PUBLICATIONS ═══════════ -->
+<h2 class="cv-section">Selected Publications</h2>
 
-<div class="ri-group">
-  <div class="ri-title">Digital Humanities & Computational Text Analysis</div>
-  <div class="ri-desc">Formal and computational models of discourse structure; computational measurement of coherence, cohesion, and information flow; graph-based and network representations of discourse; discourse dependency and cross-framework conversion (RST, PDTB, dependency); multilingual discourse parsing; distant reading and large-scale diachronic analysis of literary and scholarly texts; computational modeling of lexical semantic change and language evolution.</div>
+<p><em>* indicates corresponding author.</em> Full list: <a href="{{ site.baseurl }}/publications/">Publications</a> · <a href="https://scholar.google.com/citations?user=zE_8aHUAAAAJ&amp;hl=en">Google Scholar</a></p>
+
+**Selected Conference Papers:**
+
+<div class="cv-card">
+  <h4>ICLR (2027) <span class="cv-tag cv-tag-green">Accepted</span></h4>
+  <p>Wang, R., &amp; <strong>Sun, K.*</strong> Post-Training Changes Replies to Emotional Messages While Measured Affect Representations Remain Stable. [<a href="https://openreview.net/forum?id=s1LKsHTyUa">OpenReview</a>]</p>
 </div>
 
-<div class="ri-group">
-  <div class="ri-title">Computational Linguistics & NLP</div>
-  <div class="ri-desc">Fine-tuning and adaptation of LLMs for philological and humanistic research; neural-symbolic prompting & reasoning; hyper-dimensional & structured semantic representations; emotion and personality detection (text + multimodal); automatic essay scoring and feedback systems; machine translation evaluation for literary and scholarly texts.</div>
+<div class="cv-card">
+  <h4>ICLR (2027) <span class="cv-tag cv-tag-green">Accepted</span></h4>
+  <p>Wang, R., &amp; <strong>Sun, K.*</strong> Beyond Lexical Alignment: Testing Cross-Lingual Colour Representations against Human Naming. [<a href="https://openreview.net/forum?id=N7Q7Lhbywj">OpenReview</a>]</p>
 </div>
 
-<div class="ri-group">
-  <div class="ri-title">AI Methods, Ethics & Didactics</div>
-  <div class="ri-desc">Efficient training & inference in LLMs; evaluations and benchmarking of AI models; cognitive-inspired reasoning in LLMs; critical assessment of AI biases, cultural tendencies, and societal impacts; development of DH-related curricula integrating AI literacy and ethical reflection.</div>
+<div class="cv-card">
+  <h4>Findings of EMNLP (2026)</h4>
+  <p>Wang, R., <strong>Sun, K.*</strong>, &amp; Guo, Y. Polite but Misaligned: Evaluating LLM Politeness Judgments Against Human Pragmatic Norms. 26402–26421. [<a href="https://doi.org/10.18653/2026.findings-emnlp.1248">DOI</a>]</p>
 </div>
 
-<div class="ri-group">
-  <div class="ri-title">Computational Cognitive Science</div>
-  <div class="ri-desc">Computational theories of cognition and learning; mechanistic and predictive models of human cognition; computational modeling of multilingual and multimodal language processing; neuro-computational models linking behavior, eye-tracking, EEG, MEG, and fMRI signals; discriminative and error-driven learning models.</div>
+<div class="cv-card">
+  <h4>INTERSPEECH (2026)</h4>
+  <p><strong>Sun, K.</strong>, &amp; Wang, R. Non-linear Effects of Semantic Relevance on Word Duration in Spontaneous Speech. 107–111. [<a href="https://doi.org/10.21437/Interspeech.2026-2730">DOI</a>]</p>
 </div>
 
-<div class="ri-group">
-  <div class="ri-title">Computational Social Science</div>
-  <div class="ri-desc">Sociolinguistic stratification and historical corpus analysis; sentiment analysis; AI-aided social network modeling; AI safety, ethics, and social impacts.</div>
+<div class="cv-card">
+  <h4>INTERSPEECH (2026)</h4>
+  <p>Wang, R., &amp; <strong>Sun, K.*</strong> Not Flat, But Disorganised: Prosodic and Segmental Divergence in Neural TTS. 2984–2988. [<a href="https://doi.org/10.21437/Interspeech.2026-1062">DOI</a>]</p>
 </div>
 
-<div class="ri-group">
-  <div class="ri-title">Data Analysis & Statistical Methods</div>
-  <div class="ri-desc">Large-scale data collection, curation, and mining; advanced statistical modeling (mixed-effects regression, GAM/GAMM, Bayesian hierarchical modeling); time-series and longitudinal models; causal inference; model comparison and robustness analysis.</div>
+**Selected Journal Papers:**
+
+<div class="cv-card">
+  <h4>PNAS (2022) <span class="cv-tag cv-tag-green">Featured by MIT Technology Review</span></h4>
+  <p><strong>Sun, K.</strong> Colloquialization as a key factor in historical changes of rational and emotional words. 119(26), e2205563119. [<a href="https://doi.org/10.1073/pnas.2205563119">DOI</a>]</p>
+</div>
+
+<div class="cv-card">
+  <h4>Cognition (2025)</h4>
+  <p><strong>Sun, K.*</strong>, &amp; Liu, H. Attention-aware semantic relevance predicting Chinese sentence reading. 105991. [<a href="https://doi.org/10.1016/j.cognition.2024.105991">DOI</a>]</p>
+</div>
+
+<div class="cv-card">
+  <h4>Neural Networks (2025)</h4>
+  <p>Wang, R., &amp; <strong>Sun, K.*</strong> DSPy-based neural-symbolic pipeline to enhance spatial reasoning in LLMs. 193, 108022. [<a href="https://doi.org/10.1016/j.neunet.2025.108022">DOI</a>]</p>
+</div>
+
+<div class="cv-card">
+  <h4>Neurocomputing (2026)</h4>
+  <p><strong>Sun, K.*</strong>, &amp; Wang, R.* Breaking myths in LLM scaling and emergent abilities with a comprehensive statistical analysis. 670, 132542. [<a href="https://www.sciencedirect.com/science/article/pii/S092523122503214X">Article</a>]</p>
+</div>
+
+<div class="cv-card">
+  <h4>Cognitive Science (2025)</h4>
+  <p><strong>Sun, K.*</strong>, &amp; Wang, R.* Computational sentence-level metrics of reading speed and its ramifications for sentence comprehension. e70092. [<a href="https://doi.org/10.1111/cogs.70092">DOI</a>]</p>
+</div>
+
+<div class="cv-card">
+  <h4>Cognitive Computation (2026)</h4>
+  <p><strong>Sun, K.</strong>, Wang, R., &amp; Wu, Y. Affective profiles of figurative language: Cognitive and computational insights. 18, 115. [<a href="https://doi.org/10.1007/s12559-026-10648-w">DOI</a>]</p>
+</div>
+
+<div class="cv-card">
+  <h4>IEEE Transactions on Cognitive and Developmental Systems (2026)</h4>
+  <p><strong>Sun, K.</strong>, &amp; Wang, R.* Contextual semantic relevance predicting human visual attention. 18(5), 1355–1368. [<a href="https://doi.org/10.1109/TCDS.2026.3683873">DOI</a>]</p>
+</div>
+
+<div class="cv-card">
+  <h4>Journal of Artificial Intelligence Research (2026) <span class="cv-tag cv-tag-green">Accepted</span></h4>
+  <p><strong>Sun, K.</strong>, &amp; Wang, R. A novel dependency framework for enhancing discourse data analysis.</p>
+</div>
+
+<div class="cv-card">
+  <h4>Linguistics (2026) <span class="cv-tag cv-tag-green">Accepted</span></h4>
+  <p><strong>Sun, K.</strong>, Wang, R., &amp; Baayen, H. Semantic coherence predicts reading fixation durations across languages beyond surprisal and lexical factors.</p>
+</div>
+
+<div class="cv-card">
+  <h4>Psychonomic Bulletin &amp; Review (2023)</h4>
+  <p><strong>Sun, K.*</strong>, Wang, Q., &amp; Lu, X. An interpretable measure of semantic similarity for predicting eye movements in reading. 30, 1227–1242. [<a href="https://doi.org/10.3758/s13423-022-02240-8">DOI</a>]</p>
+</div>
+
+**Selected Preprints (not peer-reviewed):**
+
+<div class="cv-card">
+  <h4>Preprint (2026)</h4>
+  <p><strong>Sun, K.</strong>, &amp; Wang, R. Sequential contextual fit predicts human behavioural and neural dynamics across domains. [<a href="https://arxiv.org/abs/2609.20179">arXiv</a>]</p>
+</div>
+
+<div class="cv-card">
+  <h4>Preprint (2026)</h4>
+  <p><strong>Sun, K.</strong>, &amp; Wang, R. Contextual semantic relevance and word surprisal predict N400 and P600 dynamics during naturalistic reading. [<a href="https://arxiv.org/abs/2607.04107">arXiv</a>]</p>
+</div>
+
+<div class="cv-card">
+  <h4>Preprint (2026)</h4>
+  <p><strong>Sun, K.</strong>, &amp; Wang, R. Contextual semantic relevance tracks fMRI BOLD responses during naturalistic speech comprehension. [<a href="https://arxiv.org/abs/2607.15856">arXiv</a>]</p>
 </div>
 
 <!-- ═══════════ GRANTS & FUNDING ═══════════ -->
-<div class="cv-section">💰 Grants & Funding</div>
+<h2 class="cv-section">Grants & Funding</h2>
 
 **As Principal Investigator:**
 
 <div class="fund-item">
   <div>
-    <div class="fund-name">China National Science Grant</div>
-    <div class="fund-detail">Attention-aware computational metrics for human multimodal language processing · No. 62512398 · 2025</div>
+    <div class="fund-name">National Social Science Fund of China (Key Project)</div>
+    <div class="fund-detail">Cognitive-computational mechanisms of contextual semantic processing in Chinese · No. 26AYY010 · 2026</div>
   </div>
-  <div class="fund-amount">¥500K</div>
+  <div class="fund-amount">RMB 350K</div>
+</div>
+
+<div class="fund-item">
+  <div>
+    <div class="fund-name">National Natural Science Foundation of China</div>
+    <div class="fund-detail">Investigating the dissociation between representations and behaviour in large language models · No. 62512398 · 2025</div>
+  </div>
+  <div class="fund-amount">RMB 500K</div>
 </div>
 
 <div class="fund-item">
   <div>
     <div class="fund-name">National Social Science Fund of China</div>
-    <div class="fund-detail">Investigating Chinese discourse structure through topic chain and event knowledge · No. 15YY038 · 2015–2020</div>
+    <div class="fund-detail">Investigating Chinese discourse structure through topic chain and event knowledge · No. 15CYY038 · 2015–2020</div>
   </div>
-  <div class="fund-amount">¥200K</div>
+  <div class="fund-amount">RMB 200K</div>
 </div>
 
 <div class="fund-item">
@@ -560,7 +657,7 @@ redirect_from:
     <div class="fund-name">China Postdoctoral Science Foundation, Outstanding Fund</div>
     <div class="fund-detail">Computational-cognitive studies on run-on sentences in Chinese · No. 2018T110581 · 2017–2020</div>
   </div>
-  <div class="fund-amount">¥150K</div>
+  <div class="fund-amount">RMB 150K</div>
 </div>
 
 <div class="fund-item">
@@ -568,7 +665,7 @@ redirect_from:
     <div class="fund-name">Social Science Fund of Zhejiang Province</div>
     <div class="fund-detail">The textual function of topic chains and its application in translation · No. 13NDYB145 · 2013–2015</div>
   </div>
-  <div class="fund-amount">¥30K</div>
+  <div class="fund-amount">RMB 30K</div>
 </div>
 
 <div class="fund-item">
@@ -576,7 +673,7 @@ redirect_from:
     <div class="fund-name">Zhejiang Provincial Social Science Association</div>
     <div class="fund-detail">A computational approach to commas in Chinese texts · No. 2012N067 · 2012–2014</div>
   </div>
-  <div class="fund-amount">¥9K</div>
+  <div class="fund-amount">RMB 9K</div>
 </div>
 
 <div class="fund-item">
@@ -584,17 +681,19 @@ redirect_from:
     <div class="fund-name">Education Fund of Zhejiang Province</div>
     <div class="fund-detail">"One-stop" English teaching platform via multimedia network · No. 2014SCG090 · 2012–2015</div>
   </div>
-  <div class="fund-amount">¥5K</div>
+  <div class="fund-amount">RMB 5K</div>
 </div>
 
-**As Co-PI / Member:**
+**Collaborative Projects (Co-PI or Project Member):**
+
+<p>Amounts below refer to the total project awards, not personal funding.</p>
 
 <div class="fund-item">
   <div>
     <div class="fund-name">National Social Science Fund of China</div>
-    <div class="fund-detail">The complex structure of news texts in Chinese · No. 18BYY184 · Co-PI</div>
+    <div class="fund-detail">Research on the complex structure of modern Chinese news discourse · No. 18BYY184 · 2018 · Co-PI</div>
   </div>
-  <div class="fund-amount">¥200K</div>
+  <div class="fund-amount">RMB 200K</div>
 </div>
 
 <div class="fund-item">
@@ -605,139 +704,91 @@ redirect_from:
   <div class="fund-amount">€2.5M</div>
 </div>
 
-<!-- ═══════════ SELECTED PUBLICATIONS ═══════════ -->
-<div class="cv-section">📚 Selected Recent Publications</div>
-
-<p><em>* indicates corresponding author · Full list: <a href="https://scholar.google.com/citations?user=zE_8aHUAAAAJ&hl=en">Google Scholar</a></em></p>
-
-**Peer-Reviewed Journal Papers (2022–2026):**
-
-<div class="cv-card">
-  <h4>[J1] Journal of Artificial Intelligence Research (2026)</h4>
-  <p>Sun, K. & Wang, R. A novel dependency framework for enhancing discourse data analysis.</p>
+<div class="fund-item">
+  <div>
+    <div class="fund-name">European Research Council (ERC) Advanced Grant, SUBLIMINAL</div>
+    <div class="fund-detail">Subliminal learning in the Mandarin lexicon · No. 101054902 · Project participant (University of Tübingen)</div>
+  </div>
 </div>
 
-<div class="cv-card">
-  <h4>[J2] IEEE Trans. Cognitive Development and System (2026)</h4>
-  <p>Sun, K. & Wang, R. The roles of contextual semantic relevance metrics in human visual processing.</p>
-</div>
+<!-- ═══════════ LEADERSHIP ═══════════ -->
+<h2 class="cv-section">Academic Leadership &amp; Research Development</h2>
+<ul>
+  <li>Director, Institute of AI and Language Science, Tongji University: coordinate research initiatives, interdisciplinary collaboration and AI-related curriculum development.</li>
+  <li>Lead the Language in Minds and Machines (LiMM) Lab, bringing together computational linguistics, cognitive science and machine learning.</li>
+  <li>Principal investigator at the Tongji AI Center and Center for Digital Humanities; develop interdisciplinary research and doctoral training.</li>
+  <li>Coordinate computing, quantitative methods and language technology teaching, and mentor early-career colleagues in research and curriculum development.</li>
+</ul>
 
+<!-- ═══════════ RESEARCH PROJECTS ═══════════ -->
+<h2 class="cv-section">Selected Research Projects</h2>
 <div class="cv-card">
-  <h4>[J3] Linguistics (2026)</h4>
-  <p>Sun, K., Wang, R., & Baayen, H. Semantic coherence predicts reading fixation durations across languages beyond surprisal and lexical factors.</p>
-</div>
-
-<div class="cv-card">
-  <h4>[J4] Language and Cognition (2026)</h4>
-  <p>Sun, K. The ebb and flow of discourse connectives: Stylistic change or cognitive decline?</p>
+  <h4>Human–AI Cognitive Alignment</h4>
+  <p>Comparing machine representations and behaviour with human language, affect and pragmatic judgments. [<a href="https://openreview.net/forum?id=s1LKsHTyUa">ICLR 2027 paper</a>]</p>
 </div>
 
 <div class="cv-card">
-  <h4>[J5] Neurocomputing (2025)</h4>
-  <p>Sun, K. & Wang, R. Breaking myths in LLM scaling and emergent abilities with a comprehensive statistical analysis.</p>
+  <h4>Representation Learning and Model Behaviour</h4>
+  <p>Investigating the separation between learned features and response policies, including how model adaptation alters behaviour. [<a href="https://github.com/fivehills/Reevaluating-LLM-performance">Selected analysis code</a>]</p>
 </div>
 
 <div class="cv-card">
-  <h4>[J6] Neural Networks (2025)</h4>
-  <p>Wang, R. & Sun, K.* A pipeline of neural-symbolic integration to enhance spatial reasoning in large language models.</p>
+  <h4>Computational Models of Language Comprehension</h4>
+  <p>Developing interpretable measures of contextual semantic processing and evaluating them with behavioural, eye-tracking, EEG and fMRI evidence. [<a href="https://doi.org/10.1016/j.cognition.2024.105991">Cognition paper</a>]</p>
 </div>
 
 <div class="cv-card">
-  <h4>[J7] Cognitive Science (2024)</h4>
-  <p>Sun, K. & Wang, R. Computational sentence-level metrics for predicting human sentence comprehension.</p>
+  <h4>Multilingual Semantic and Speech Representations</h4>
+  <p>Studying human colour naming, cross-language representations and computational speech processing. [<a href="https://openreview.net/forum?id=N7Q7Lhbywj">ICLR 2027 paper</a>]</p>
 </div>
 
 <div class="cv-card">
-  <h4>[J8] Cognition (2024)</h4>
-  <p>Sun, K. & Liu, H. Attention-aware semantic relevance predicting Chinese sentence reading.</p>
+  <h4>AI for Language Learning and Assessment</h4>
+  <p>Developing and evaluating automated essay scoring, writing feedback and language assessment methods. [<a href="https://huggingface.co/KevSun/IELTS_essay_scoring">Model</a>]</p>
 </div>
 
-<div class="cv-card">
-  <h4>[J13] PNAS (2022) <span class="cv-tag cv-tag-amber">Featured by MIT Technology Review</span></h4>
-  <p>Sun, K. Colloquialization as a key factor in historical changes of rational and emotional words.</p>
-</div>
-
-<!-- ═══════════ TECHNICAL SKILLS ═══════════ -->
-<div class="cv-section">🛠️ Technical Skills</div>
-
-**Programming:**
-<div class="cv-tags">
-  <span class="cv-tag cv-tag-green">Python (advanced)</span>
-  <span class="cv-tag cv-tag-green">R (advanced)</span>
-  <span class="cv-tag cv-tag-green">PyTorch (advanced)</span>
-  <span class="cv-tag cv-tag-green">LaTeX (advanced)</span>
-  <span class="cv-tag cv-tag-green">Linux Shell (advanced)</span>
-  <span class="cv-tag cv-tag-blue">JavaScript (intermediate)</span>
-  <span class="cv-tag cv-tag-blue">HTML (intermediate)</span>
-</div>
-
-**Experimentation:**
-<div class="cv-tags">
-  <span class="cv-tag cv-tag-purple">Eye-tracker</span>
-  <span class="cv-tag cv-tag-purple">EEG</span>
-  <span class="cv-tag cv-tag-purple">Electromagnetic Articulography</span>
-  <span class="cv-tag cv-tag-purple">Online experiments</span>
-  <span class="cv-tag cv-tag-purple">E-Prime</span>
-</div>
-
-**Natural Languages:**
-<div class="cv-tags">
-  <span class="cv-tag">Chinese (native)</span>
-  <span class="cv-tag">English (fluent)</span>
-  <span class="cv-tag">Japanese (intermediate)</span>
-  <span class="cv-tag">German (intermediate)</span>
-  <span class="cv-tag">Latin (preliminary)</span>
-</div>
 
 <!-- ═══════════ SOFTWARE & TOOLS ═══════════ -->
-<div class="cv-section">💻 Software, Databases & Corpora Developed</div>
+<h2 class="cv-section">Open-Source Software, Models &amp; Research Data</h2>
+
+<p>My publicly released Hugging Face models have received <strong>600,000+ cumulative downloads</strong> (December 2026). I also develop reusable research software, multilingual corpora and databases. Explore <a href="https://huggingface.co/KevSun">Hugging Face</a>, <a href="https://github.com/fivehills">GitHub</a> and the <a href="{{ site.baseurl }}/software/">Software &amp; Tools page</a>.</p>
 
 <div class="cv-card">
-  <h4>Software & Tools</h4>
+  <h4>Language Models and Datasets</h4>
   <ul>
-    <li>Automatic converter of discourse dependency from discourse corpora</li>
-    <li>Analyzer of discourse complexity (syntactic and discourse levels)</li>
-    <li>Unified annotation tool for mining PDTB and RST corpora</li>
-    <li>Toolkit for visualizing discourse networks</li>
-    <li>Toolkit for computing attention-aware computational measures across multiple languages</li>
-    <li>AI agent for ZH-EN & EN-ZH literary and scholarly translation</li>
-    <li>Synthesis pipeline for automatic linguistic annotations applicable to philological research</li>
+    <li><a href="https://huggingface.co/KevSun/Personality_LM">Personality_LM</a> — text-based personality analysis; associated <a href="https://huggingface.co/datasets/KevSun/bigfivepersonalities">Big Five dataset</a>.</li>
+    <li><a href="https://huggingface.co/KevSun/IELTS_essay_scoring">IELTS essay scoring</a> and <a href="https://huggingface.co/KevSun/Engessay_grading_ML">multidimensional English essay grading</a> — automated writing assessment.</li>
+    <li><a href="https://huggingface.co/KevSun/IELTS_essay_comments">IELTS essay comments</a> — language-model feedback for writing revision.</li>
+    <li><a href="https://huggingface.co/KevSun/mentalhealth_LM">Mental-health text analysis model</a> — text classification for research.</li>
   </ul>
 </div>
 
 <div class="cv-card">
-  <h4>Databases</h4>
+  <h4>Research Software and Data Repositories</h4>
   <ul>
-    <li>Historical frequencies for discourse connectives across languages (1820–2010)</li>
-    <li>Norms of historical psychosemantic dimensions in English</li>
-    <li>Sentimental properties of onomatopoeia in 28 languages</li>
-  </ul>
-</div>
-
-<div class="cv-card">
-  <h4>Corpora & LLMs</h4>
-  <ul>
-    <li>Corpus of English hyphenated compounds</li>
-    <li>Balanced corpus of discourse dependency in 11 languages</li>
-    <li>Corpus of Chinese textual "run-on" sentences with multi-layer annotations</li>
-    <li>Fine-tuned LLMs for detecting personalities <span class="cv-tag cv-tag-green">160K downloads</span></li>
-    <li>Fine-tuned LLMs for detecting mental health</li>
-    <li>LLMs for grading English composition for IELTS and L2 <span class="cv-tag cv-tag-green">120K downloads</span></li>
-    <li>Generative LLMs for diagnosing English writings for IELTS</li>
-    <li>Synthesis software of automatic linguistic analysis using LLMs</li>
+    <li><a href="https://github.com/fivehills/Reevaluating-LLM-performance">Reevaluating LLM Performance</a> — statistical analysis of model scaling and benchmark performance.</li>
+    <li><a href="https://github.com/fivehills/discourse-corpora-resources">Discourse Corpora Resources</a> — multilingual resources and PDTB-to-dependency conversion scripts.</li>
+    <li><a href="https://github.com/fivehills/HisDisCon">Historical Discourse Connectives</a> — diachronic lexical and discourse datasets.</li>
+    <li>Computational measures of contextual semantic relevance, discourse complexity and discourse network visualisation.</li>
+    <li>Multilayer Chinese discourse corpus, multilingual discourse dependency resources and historical psychosemantic data.</li>
+    <li>Chinese scientific and technological civilisation: database, knowledge graph, website and domain-specific model development.</li>
   </ul>
 </div>
 
 <!-- ═══════════ TEACHING ═══════════ -->
-<div class="cv-section">🎓 Teaching</div>
+<h2 class="cv-section">Teaching &amp; Curriculum Development</h2>
+
+<p>I independently designed, developed and taught my courses at Tongji University and the University of Tübingen. Teaching covers undergraduate and graduate levels, including programming, computational modelling, language science and AI. I am developing a Chinese-language introductory computational linguistics textbook for humanities and social science students.</p>
 
 <div class="cv-card">
-  <h4>Tongji University (2025/2026 Winter & Summer Semester)</h4>
+  <h4>Tongji University (Current &amp; Upcoming Teaching)</h4>
   <div class="cv-tags" style="margin-top: 0.4rem;">
     <span class="cv-tag cv-tag-blue">Introduction to Computational Linguistics</span>
-    <span class="cv-tag cv-tag-blue">Advanced Natural Language Processing</span>
+    <span class="cv-tag cv-tag-blue">Advanced Natural Language Processing (Graduate)</span>
+    <span class="cv-tag cv-tag-green">Large Language Models: Principles and Applications (Spring 2027 · Upcoming)</span>
     <span class="cv-tag cv-tag-blue">Methods in Language Sciences</span>
     <span class="cv-tag cv-tag-blue">Project-based Digital Humanities</span>
+    <span class="cv-tag cv-tag-blue">Digital and Intelligent Humanities (Undergraduate)</span>
   </div>
 </div>
 
@@ -751,13 +802,23 @@ redirect_from:
   <p>Contrastive Analysis of Chinese and English · Computer-Aided Translation · Corpus Linguistics · Language and Society · English Reading & Writing</p>
 </div>
 
-<div class="cv-card">
-  <h4>Taizhou University (2007–2009)</h4>
-  <p>Introduction to Linguistics · English Reading & Writing · L2 Learning Strategies</p>
-</div>
+<!-- ═══════════ RESEARCH SUPERVISION ═══════════ -->
+<h2 class="cv-section">Doctoral &amp; Student Supervision</h2>
+<ul>
+  <li>Recruit and supervise PhD students through Tongji University and its interdisciplinary AI and digital humanities research centres.</li>
+  <li>Co-supervised two doctoral dissertations; supervised approximately 50 undergraduate and master's theses.</li>
+  <li>Mentor students in computational modelling, AI evaluation, language sciences and reproducible research.</li>
+</ul>
+
+<!-- ═══════════ INVITED TALKS ═══════════ -->
+<h2 class="cv-section">Selected Invited Talks &amp; Keynotes</h2>
+<ul>
+  <li><strong>2023:</strong> Attention-aware sentence-level metrics predicting human sentence comprehension. Keynote, 5th China-Germany Intelligent Robotics Conference, Tübingen.</li>
+  <li><strong>2019:</strong> A regression model for simulating and predicting the use of periods by Chinese natives. Invited keynote, Punctuation Seen Internationally, Regensburg.</li>
+</ul>
 
 <!-- ═══════════ AWARDS ═══════════ -->
-<div class="cv-section">🏅 Awards & Achievements</div>
+<h2 class="cv-section">Awards & Achievements</h2>
 
 <div class="award-item">
   <span class="aw-year">2016</span>
@@ -781,28 +842,85 @@ redirect_from:
 </div>
 
 <!-- ═══════════ EDITORIAL & SERVICE ═══════════ -->
-<div class="cv-section">📝 Journal Editorial Roles & Academic Service</div>
+<h2 class="cv-section">Journal Editorial Roles & Academic Service</h2>
 
-**Editorial Boards:**
+**Editorial Appointments:**
 <div class="cv-tags" style="margin-bottom: 0.8rem;">
   <span class="cv-tag cv-tag-purple">Review Editor · Frontiers in Psychology</span>
   <span class="cv-tag cv-tag-purple">Editorial Board · Scientific Reports</span>
   <span class="cv-tag cv-tag-purple">Editorial Board · BMC Psychology</span>
+  <span class="cv-tag cv-tag-purple">Editorial Board · Humanities and Social Sciences Communications</span>
 </div>
 
-**Reviewing:** Reviewer for **80+ international SSCI/SCI journals** including *Psychological Science*, *Nature Human Behavior*, *Cognitive Science*, *Linguistics*, *Big Data & Society*, *PLoS ONE*, *IEEE Access*. Reviewer for top AI conferences: *ACL*, *EMNLP*, *ICML*. Reviewer for National Social Science Funding of China and National Science Funding of Poland.
+**Conference Service:** Area Chair, ACL Rolling Review. Reviewer for major AI and NLP conferences, including ACL, EMNLP, ICLR, and ICML.
+
+**Journal Reviewing:** Reviewer for 80+ international journals including *Nature Human Behaviour*, *Nature Communications*, *Psychological Science*, *Cognitive Science*, *Linguistics*, *Big Data & Society*, *PLOS ONE*, and *IEEE Access*.
+
+**Research Evaluation:** Reviewer for national research funding bodies in China and Poland.
 
 **Service:**
-- Supervised approx. 50 bachelor and master theses since 2010
-- Co-supervised two PhD dissertations (Huiyuan Jin, Yalan Wang), 07.2017–12.2021
 - Organized the International Morphological Processing Conference, Tübingen (Nov 2019)
 - Organizer, Academic Forum, Zhejiang International Studies University (2013–2016)
 - Temporary Coordinator, Collaborative Innovation Center, Zhejiang University (2016–2017)
 
+<!-- ═══════════ TECHNICAL SKILLS ═══════════ -->
+<h2 class="cv-section">Technical Skills</h2>
+
+**Programming:**
+<div class="cv-tags">
+  <span class="cv-tag cv-tag-green">Python (advanced)</span>
+  <span class="cv-tag cv-tag-green">R (advanced)</span>
+  <span class="cv-tag cv-tag-green">PyTorch (advanced)</span>
+  <span class="cv-tag cv-tag-green">LaTeX (advanced)</span>
+  <span class="cv-tag cv-tag-green">Linux Shell (intermediate)</span>
+  <span class="cv-tag cv-tag-blue">C (intermediate)</span>
+  <span class="cv-tag cv-tag-blue">JavaScript (intermediate)</span>
+  <span class="cv-tag cv-tag-blue">HTML (intermediate)</span>
+</div>
+
+**Machine Learning & Quantitative Methods:**
+<div class="cv-tags">
+  <span class="cv-tag cv-tag-green">LLM probing &amp; representation analysis</span>
+  <span class="cv-tag cv-tag-green">Controlled model interventions</span>
+  <span class="cv-tag cv-tag-green">Speech self-supervised learning</span>
+  <span class="cv-tag cv-tag-green">Model adaptation &amp; evaluation</span>
+  <span class="cv-tag cv-tag-blue">Mixed-effects regression</span>
+  <span class="cv-tag cv-tag-blue">GAM / GAMM</span>
+  <span class="cv-tag cv-tag-blue">Bayesian modelling</span>
+  <span class="cv-tag cv-tag-blue">Time-series analysis</span>
+</div>
+
+**Experimental & Behavioural Methods:**
+<div class="cv-tags">
+  <span class="cv-tag cv-tag-purple">Eye-tracking</span>
+  <span class="cv-tag cv-tag-purple">EEG / ERP analysis</span>
+  <span class="cv-tag cv-tag-purple">fMRI data analysis</span>
+  <span class="cv-tag cv-tag-purple">Electromagnetic Articulography</span>
+  <span class="cv-tag cv-tag-purple">Online experiments</span>
+  <span class="cv-tag cv-tag-purple">E-Prime</span>
+</div>
+
+**Natural Languages:**
+<div class="cv-tags">
+  <span class="cv-tag">Chinese (native)</span>
+  <span class="cv-tag">English (fluent)</span>
+  <span class="cv-tag">Japanese (intermediate)</span>
+  <span class="cv-tag">German (intermediate)</span>
+  <span class="cv-tag">Latin (preliminary)</span>
+</div>
+
 <!-- ═══════════ LINKS ═══════════ -->
-<div class="cv-section">🔗 Professional Networks</div>
+<h2 class="cv-section">Professional Networks</h2>
 
 <div class="link-grid">
+  <a class="link-card" style="grid-column: 1 / -1;" href="{{ site.baseurl }}/files/Kun_Sun_Academic_CV.pdf">
+    Download Academic CV (PDF)
+    <span class="lc-sub">Printable academic curriculum vitae</span>
+  </a>
+  <a class="link-card" style="grid-column: 1 / -1;" href="https://sfs.tongji.edu.cn/info/1025/1671.htm">
+    <span class="lc-icon">🏛️</span>Tongji University
+    <span class="lc-sub">Official Faculty Profile</span>
+  </a>
   <a class="link-card" href="https://scholar.google.com/citations?user=zE_8aHUAAAAJ&hl=en">
     <span class="lc-icon">📊</span>Google Scholar
     <span class="lc-sub">Publications & Citations</span>
@@ -831,10 +949,9 @@ redirect_from:
 
 <!-- ═══════════ FOOTER ═══════════ -->
 <div class="cv-footer">
-  <div class="footer-quote">"Bridging the gap between human cognition and artificial intelligence through computational linguistics and cognitive science."</div>
-  📧 kunsun@tongji.edu.cn · 🌐 <a href="https://kevsuncl.github.io">kevsuncl.github.io</a>
+  📧 <a href="mailto:kunsun@tongji.edu.cn">kunsun@tongji.edu.cn</a> · 🌐 <a href="https://kevsuncl.github.io">kevsuncl.github.io</a>
 </div>
 
 ---
 
-*Last updated: March 2026*
+*Last updated: December 2026*
