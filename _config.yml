@@ -15,7 +15,7 @@ repository               : "KevSunCL/KevSunCL.github.io"
 author:
   # Biographic information
   avatar           : "Sun_K.jpg"
-  avatar_style     : "border-radius: 50%; width: 200px; height: 200px; object-fit: cover;"
+  avatar_style     : "border-radius: 50%; width: 180px; height: 160px; object-fit: cover;"
   name             : "Kevin (Kun) Sun"
   pronouns         :  "He/him"  
   bio              : "Tenured Full Professor"
