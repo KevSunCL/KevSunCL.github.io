@@ -343,8 +343,8 @@ My research is organized around four interconnected directions:
 .research-figures {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1rem;
-  margin: 1.2rem 0 2rem;
+  gap: 0.8rem;
+  margin: 0.8rem 0 1.5rem;
   align-items: center;
 }
 
@@ -353,28 +353,33 @@ My research is organized around four interconnected directions:
   padding: 0;
   border: none;
   background: transparent;
+  box-shadow: none;
   min-width: 0;
 }
 
-.research-figure a {
+.research-figure a,
+.research-figure a:hover {
   display: block;
   border: none;
+  background: transparent;
+  box-shadow: none;
   text-decoration: none;
 }
 
 .research-figure img {
   display: block;
   width: 100%;
-  aspect-ratio: 2 / 1;
+  aspect-ratio: 2.3 / 1;
   object-fit: contain;
   border: none;
-  border-radius: 4px;
+  border-radius: 3px;
+  box-shadow: none;
 }
 
 @media (max-width: 700px) {
   .research-figures {
     grid-template-columns: 1fr;
-    gap: 0.8rem;
+    gap: 0.6rem;
   }
 }
 </style>
