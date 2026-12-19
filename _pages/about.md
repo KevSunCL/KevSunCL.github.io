@@ -349,9 +349,6 @@ My research is organized around four interconnected directions:
            alt="Computational Modeling of Human Cognition"
            loading="lazy">
     </a>
-    <figcaption>
-      Computational Modeling of Human Cognition
-    </figcaption>
   </figure>
 
   <figure class="research-figure">
@@ -361,9 +358,6 @@ My research is organized around four interconnected directions:
            alt="Cognitive Alignment between Human and AI"
            loading="lazy">
     </a>
-    <figcaption>
-      Cognitive Alignment between Human and AI
-    </figcaption>
   </figure>
 
   <figure class="research-figure">
@@ -373,9 +367,6 @@ My research is organized around four interconnected directions:
            alt="Cognitively Grounded Artificial Intelligence"
            loading="lazy">
     </a>
-    <figcaption>
-      Cognitively Grounded Artificial Intelligence
-    </figcaption>
   </figure>
 
 </div>
