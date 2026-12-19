@@ -339,6 +339,46 @@ My research is organized around four interconnected directions:
 
 </div>
 
+<style>
+.research-figures {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.2rem 0 2rem;
+  align-items: center;
+}
+
+.research-figure {
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: transparent;
+  min-width: 0;
+}
+
+.research-figure a {
+  display: block;
+  border: none;
+  text-decoration: none;
+}
+
+.research-figure img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  object-fit: contain;
+  border: none;
+  border-radius: 4px;
+}
+
+@media (max-width: 700px) {
+  .research-figures {
+    grid-template-columns: 1fr;
+    gap: 0.8rem;
+  }
+}
+</style>
+
 <!-- Research illustrations -->
 <div class="research-figures">
 
@@ -346,8 +386,7 @@ My research is organized around four interconnected directions:
     <a href="{{ site.baseurl }}/images/computational_cognition1.png"
        target="_blank" rel="noopener">
       <img src="{{ site.baseurl }}/images/computational_cognition1.png"
-           alt="Computational Modeling of Human Cognition"
-           loading="lazy">
+           alt="" loading="lazy">
     </a>
   </figure>
 
@@ -355,8 +394,7 @@ My research is organized around four interconnected directions:
     <a href="{{ site.baseurl }}/images/cognitive_alignment1.png"
        target="_blank" rel="noopener">
       <img src="{{ site.baseurl }}/images/cognitive_alignment1.png"
-           alt="Cognitive Alignment between Human and AI"
-           loading="lazy">
+           alt="" loading="lazy">
     </a>
   </figure>
 
@@ -364,8 +402,7 @@ My research is organized around four interconnected directions:
     <a href="{{ site.baseurl }}/images/cognitive_inspired_ai1.png"
        target="_blank" rel="noopener">
       <img src="{{ site.baseurl }}/images/cognitive_inspired_ai1.png"
-           alt="Cognitively Grounded Artificial Intelligence"
-           loading="lazy">
+           alt="" loading="lazy">
     </a>
   </figure>
 
