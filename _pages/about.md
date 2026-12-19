@@ -198,7 +198,45 @@ redirect_from:
   font-weight: 700;
   letter-spacing: 0.2px;
 }
+/* Research illustrations */
+.research-figures {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.2rem 0 2rem;
+}
 
+.research-figure {
+  margin: 0;
+  padding: 0.65rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  min-width: 0;
+}
+
+.research-figure img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  object-fit: contain;
+  border-radius: 4px;
+}
+
+.research-figure figcaption {
+  margin-top: 0.65rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+  text-align: center;
+  line-height: 1.4;
+}
+
+@media (max-width: 700px) {
+  .research-figures {
+    grid-template-columns: 1fr;
+  }
+}
 /* ── Publication list ── */
 .pub-list {
   list-style: none;
@@ -298,6 +336,47 @@ My research is organized around four interconnected directions:
       human alignment, and translating these into responsible applications.
     </p>
   </div>
+
+</div>
+
+<!-- Research illustrations -->
+<div class="research-figures">
+
+  <figure class="research-figure">
+    <a href="{{ site.baseurl }}/images/computational_cognition1.png"
+       target="_blank" rel="noopener">
+      <img src="{{ site.baseurl }}/images/computational_cognition1.png"
+           alt="Computational Modeling of Human Cognition"
+           loading="lazy">
+    </a>
+    <figcaption>
+      Computational Modeling of Human Cognition
+    </figcaption>
+  </figure>
+
+  <figure class="research-figure">
+    <a href="{{ site.baseurl }}/images/cognitive_alignment1.png"
+       target="_blank" rel="noopener">
+      <img src="{{ site.baseurl }}/images/cognitive_alignment1.png"
+           alt="Cognitive Alignment between Human and AI"
+           loading="lazy">
+    </a>
+    <figcaption>
+      Cognitive Alignment between Human and AI
+    </figcaption>
+  </figure>
+
+  <figure class="research-figure">
+    <a href="{{ site.baseurl }}/images/cognitive_inspired_ai1.png"
+       target="_blank" rel="noopener">
+      <img src="{{ site.baseurl }}/images/cognitive_inspired_ai1.png"
+           alt="Cognitively Grounded Artificial Intelligence"
+           loading="lazy">
+    </a>
+    <figcaption>
+      Cognitively Grounded Artificial Intelligence
+    </figcaption>
+  </figure>
 
 </div>
 
